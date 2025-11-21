@@ -1,0 +1,148 @@
+Build a fully responsive, luxury-minimalist React + Tailwind CSS website for an event-planning company in Lagos, Nigeria named Dunamis Event.
+
+General Requirements
+
+Use React (Vite)
+
+Use Tailwind CSS
+
+Use Framer Motion for animations
+
+Clean, modern, component-based structure
+
+Mobile-first layout
+
+Sticky navbar with smooth scrolling
+
+Fully responsive on mobile, tablet, desktop
+
+Include a hamburger menu for mobile navigation
+
+Design Style
+
+Luxury minimalist aesthetic
+
+Colors: White (#FFFFFF), Jet Black (#111111), Metallic Gold (#D4AF37)
+
+Use a premium serif font (e.g., Playfair Display) for headings
+
+Use a clean sans-serif font (e.g., Inter or Urbanist) for body text
+
+Very spacious layout with generous padding
+
+Soft shadows, subtle gradients, elegant lines
+
+Unique elements: floating shapes, animated section dividers, gold hover glow
+
+Animations (must be included)
+
+Smooth fade-in + slide-up for all sections using Framer Motion
+
+Hover gold glow effect on buttons and cards
+
+Parallax scrolling effect for the hero section background
+
+Subtle floating shapes or particles behind hero content
+
+Portfolio images should have a 5% zoom hover animation
+
+Section titles should have a gold animated underline that grows on scroll
+
+Sections to Create
+1. Navbar
+
+Sticky
+
+Transparent on hero, solid on scroll
+
+Hamburger menu for mobile
+
+Links: Home, Services, Portfolio, About, Contact
+
+2. Hero Section
+
+Full-screen hero with soft background shapes
+
+Big serif headline: “Dunamis Event – Premium Event Planning in Lagos”
+
+Sub-text: high-class, soft, minimal
+
+WhatsApp CTA:
+https://wa.me/<phone>?text=Hello! I’d like to plan an event with Dunamis Event.
+
+Gold accent button
+
+Parallax background (image placeholder)
+
+3. Services Section
+
+Grid of 6 luxury cards
+
+Services: Weddings, Corporate Events, Birthdays, Decoration, Vendor Coordination, Budget Planning
+
+Add gold glow hover animation
+
+4. Portfolio Section
+
+Responsive gallery (3 columns desktop, 2 tablet, 1 mobile)
+
+Hover zoom and soft shadow
+
+Placeholder images are fine
+
+5. About Section
+
+Elegant serif heading
+
+Short premium-tone paragraph describing Dunamis Event
+
+Fade-in animations
+
+6. Contact Section
+
+CTA text: “Ready to Plan Your Event?”
+
+Large WhatsApp button linking to the phone number
+
+Add small contact details (email + Lagos location placeholder)
+
+7. Footer
+
+Minimal
+
+© 2025 Dunamis Event
+
+Social icons (Instagram, WhatsApp, Facebook)
+
+SEO Requirements
+
+Set page title: “Dunamis Event – Premium Event Planning in Lagos”
+
+Set meta description:
+“Dunamis Event offers luxury event planning, weddings, corporate events, decoration, and vendor coordination in Lagos, Nigeria.”
+
+Include Open Graph tags in index.html
+
+Output Requirements
+
+Generate full project structure with components
+
+Include Tailwind + Framer Motion setup
+
+Provide working, styled, responsive code
+
+Include animations and unique touches exactly as specified
+
+Ensure everything looks premium, uncluttered, and modern
+
+Extra Touches
+
+Add smooth scrolling behavior
+
+Add fade-in on scroll for images
+
+Add small gold line separators between sections
+
+Ensure all text and spacing maintain a luxurious visual hierarchy
+
+Deliver a complete working project.
