@@ -55,11 +55,11 @@ export default function Navbar({ whatsappNumber = "2348012345678" }: NavbarProps
             <motion.a
               href="#home"
               onClick={(e) => handleNavClick(e, '#home')}
-              className="font-serif text-2xl lg:text-3xl font-bold text-foreground tracking-tight"
+              className="font-serif text-2xl lg:text-3xl font-bold tracking-tight"
               whileHover={{ scale: 1.02 }}
               data-testid="link-logo"
             >
-              Dunamis <span className="text-primary">Event</span>
+              <span className={isScrolled ? "text-foreground" : "text-white"}>Dunamis</span> <span className="text-primary">Event</span>
             </motion.a>
 
             <div className="hidden md:flex items-center gap-8">
